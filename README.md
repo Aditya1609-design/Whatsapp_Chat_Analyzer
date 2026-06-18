@@ -46,5 +46,3 @@ A web-based data analytics application that analyzes exported WhatsApp chats and
 - **Emoji Processing:** Emoji Library
 
 ---
-
-## 📂 Project Structure
